@@ -1,7 +1,7 @@
 [project]
 name = "orbitcalc"
 version = "0.1.0"
-description = "Add your description here"
+description = "Practice of test-driven development"
 readme = "README.md"
 authors = [
     { name = "immouiz", email = "mouizedd@gmail.com" }
