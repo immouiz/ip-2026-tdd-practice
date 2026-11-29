@@ -12,4 +12,4 @@ def delta_v(specific_impulse: float, initial_mass: float, final_mass: float) -> 
         raise ValueError(
             f"final mass {final_mass} cannot exceed initial mass {initial_mass}"
         )
-    return specific_impulse * STANDARD_GRAVITY * math.log(initial_mass / final_mass)
+    return specific_impulse*STANDARD_GRAVITY*math.log( initial_mass/final_mass)
